@@ -4,7 +4,7 @@ server:
 spring:
   datasource:
     url: ${DB_URL:jdbc:mysql://localhost:3306/food_delivery}
-    username: ${DB_USERNAME:}
+    username: ${DB_USERNAME: rasoi}
     password: ${DB_PASSWORD:}
   jpa:
     open-in-view: false
